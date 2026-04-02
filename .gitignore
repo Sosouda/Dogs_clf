@@ -1,0 +1,11 @@
+*.csv
+*.db
+*.jpg
+*.keras
+.venv/
+test/
+train/
+valid/
+.idea/
+__pycache__/
+
